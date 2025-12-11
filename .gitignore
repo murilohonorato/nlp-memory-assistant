@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Data storage (don't commit actual memories)
+backend/data/*.json
+backend/data/*.bin
+
+# IDEs
+.vscode/
+.idea/
+
+# Agent artifacts
+.gemini/
